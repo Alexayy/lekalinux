@@ -1,0 +1,9 @@
+{
+  "KPlugin": {
+    "Id": "leka-wallpaper",
+    "Name": "Leka Linux",
+    "Description": "Default wallpaper for Leka Linux",
+    "Version": "0.1",
+    "License": "Proprietary"
+  }
+}

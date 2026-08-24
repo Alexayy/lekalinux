@@ -1,0 +1,43 @@
+# live-build generated directories
+/.build/
+/binary/
+/cache/
+/chroot/
+/local/
+
+# live-build generated root files
+/binary.*
+/chroot.*
+/live-image-*
+
+# Generated disk images
+/*.iso
+/*.img
+/*.hybrid
+/*.hybrid.iso
+
+# Old live-build config backup
+/config.livebuild3-backup/
+
+# Build/package artifacts
+/*.deb
+/*.udeb
+/*.changes
+/*.buildinfo
+/*.dsc
+/*.log
+
+# Temporary files
+/tmp/
+/temp/
+*.tmp
+*.swp
+*.swo
+*~
+
+# Editors / OS
+/.idea/
+/.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
