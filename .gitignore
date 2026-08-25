@@ -1,43 +1,62 @@
-# live-build generated directories
-/.build/
-/binary/
-/cache/
-/chroot/
-/local/
+# ============================================================
+# live-build generated artifacts
+# ============================================================
 
-# live-build generated root files
-/binary.*
-/chroot.*
-/live-image-*
+.build/
+cache/
+chroot/
+binary/
+local/
 
-# Generated disk images
-/*.iso
-/*.img
-/*.hybrid
-/*.hybrid.iso
+# Generated images / ISOs
+*.iso
+*.img
+*.hybrid
+*.hybrid.iso
 
-# Old live-build config backup
-/config.livebuild3-backup/
+# Build logs
+*.log
+build.log
 
-# Build/package artifacts
-/*.deb
-/*.udeb
-/*.changes
-/*.buildinfo
-/*.dsc
-/*.log
 
+# ============================================================
+# Old / temporary live-build configuration
+# ============================================================
+
+# Backup from the ancient live-build 3.x setup.
+# Keep locally for now, but don't put this archaeology on Git.
+config.livebuild3-backup/
+
+
+# ============================================================
 # Temporary files
-/tmp/
-/temp/
+# ============================================================
+
+tmp/
+temp/
 *.tmp
 *.swp
 *.swo
 *~
-
-# Editors / OS
-/.idea/
-/.vscode/
-*.code-workspace
 .DS_Store
 Thumbs.db
+
+
+# ============================================================
+# IDE / editor
+# ============================================================
+
+.idea/
+.vscode/
+*.code-workspace
+
+
+# ============================================================
+# Package / cache leftovers
+# ============================================================
+
+*.deb
+*.udeb
+*.changes
+*.buildinfo
+*.dsc

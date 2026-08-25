@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Leka Linux
+Comment=About this build
+Exec=kdialog --title "Leka Linux" --msgbox "Leka Linux v0.1\nLearning build based on Debian."
+Icon=/usr/share/pixmaps/leka-logo.jpg
+Terminal=false
+Categories=System;

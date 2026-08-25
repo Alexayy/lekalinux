@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Leka Defaults
+Comment=Apply Leka Linux first-login defaults
+Exec=/usr/local/bin/leka-set-defaults
+OnlyShowIn=KDE;
+X-KDE-AutostartScript=true
+NoDisplay=true
