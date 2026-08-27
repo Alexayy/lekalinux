@@ -1,0 +1,14 @@
+#!/bin/sh
+
+set -e
+
+lb config noauto \
+    --distribution trixie \
+    --architecture amd64 \
+    --binary-images iso-hybrid \
+    --initsystem systemd \
+    --image-name leka-linux-0.1 \
+    --iso-application "Leka Linux 0.1" \
+    --iso-publisher "Leka Linux learning build" \
+    --iso-volume "LEKA_LINUX_0_1" \
+	"${@}"

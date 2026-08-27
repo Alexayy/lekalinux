@@ -1,6 +1,5 @@
 d binary
 d binary/isolinux
-f binary/isolinux/splash.png
 f binary/isolinux/menu.cfg
 f binary/isolinux/stdmenu.cfg
 f binary/isolinux/isolinux.cfg
@@ -18,9 +17,6 @@ d binary/EFI
 d binary/EFI/boot
 d binary/boot
 d binary/boot/grub
-f binary/boot/grub/splash.png
-d binary/boot/grub/live-theme
-f binary/boot/grub/live-theme/theme.txt
 d binary/boot/grub/x86_64-efi
 f binary/boot/grub/x86_64-efi/grub.cfg
 f binary/boot/grub/config.cfg
@@ -31,4 +27,4 @@ f binary/boot/grub/efi.img
 f binary/efi.img
 d binary/.disk
 f binary/.disk/mkisofs
-f live-image-amd64.hybrid.iso
+f leka-linux-0.1-amd64.hybrid.iso

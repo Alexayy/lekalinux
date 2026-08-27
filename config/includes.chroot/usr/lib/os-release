@@ -2,6 +2,11 @@ NAME="Leka Linux"
 PRETTY_NAME="Leka Linux 0.1"
 ID=leka
 ID_LIKE=debian
+
 VERSION_ID="0.1"
-VERSION="0.1"
-VERSION_CODENAME=prototype
+VERSION="0.1 (Debian 13 Trixie)"
+VERSION_CODENAME=trixie
+
+DEBIAN_CODENAME=trixie
+VARIANT="Live learning build"
+VARIANT_ID=live
