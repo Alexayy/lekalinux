@@ -1,0 +1,15 @@
+#!/bin/sh
+
+set -e
+
+echo "Configuring Leka Linux Plymouth theme..."
+
+if ! plymouth-set-default-theme --list | grep -qx 'leka'; then
+    echo "ERROR: Leka Plymouth theme was not found."
+    exit 1
+fi
+
+plymouth-set-default-theme leka
+update-initramfs -u -k all
+
+echo "Leka Linux Plymouth theme configured."

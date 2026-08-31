@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Leka Linux
+Description=Leka Linux boot theme
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/leka
+ScriptFile=/usr/share/plymouth/themes/leka/leka.script

@@ -8,11 +8,21 @@ chroot/
 binary/
 local/
 
+# live-build generated metadata
+chroot.*
+binary.*
+
+
 # Generated images / ISOs
 *.iso
 *.img
 *.hybrid
 *.hybrid.iso
+
+# Generated image metadata
+*.contents
+*.files
+*.packages
 
 # Build logs
 *.log
